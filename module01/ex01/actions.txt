@@ -1,14 +1,13 @@
-
 | Action | Owner | Deadline |
 |---|---|---|
-| Send matt brass 3D renders of the 3 lamps to Helena Brandt | Sofia Reyes | Within 5 days (approximately 3 days remaining) |
-| Produce and deliver 3 prototypes in a matt brass finish | Thomas Petit | In 9 days |
-| Clarify when the packaging files are needed and whether Helena Brandt must approve them before printing | You (Project Manager) | As soon as possible |
-| Update AUBE packaging with Bazar Betelgeuse's new logo according to the new brand guidelines | Sofia Reyes | Before printing; new logo rollout in 12 days |
-| Deliver 1,500 glass globes to the Light City site | Kofi Mensah (Santraginus Glass) | In 3 weeks |
-| Confirm the exact number of glass globes (1,500 or more) for transport booking so the carrier slot isn't lost | You (Project Manager), Thomas Petit and Aiko Nguyen | Within 6 days |
-| Book transport for the glass globe delivery | Aiko Nguyen | Within 6 days |
-| Complete 2 weeks of assembly and 3 days of transport to Bazar Betelgeuse warehouses for launch | Thomas Petit and Aiko Nguyen | Before the launch in 45 days |
-| Prepare and deliver a short, clear AUBE status update covering the current status, risks and suggestions for the management committee | You (Project Manager) | Before the management committee in 3 days at 9:00 AM |
-| Hold a call with Helena Brandt to reassure her and give a firm answer on order quantities (1,500 units for launch, with the possibility of 300 additional units delivered one week later) | You (Project Manager) | In the next few days / before the launch |
-
+| Send the matt brass 3D renders of the 3 lamps to Helena Brandt | Sofia Reyes | In 3 days |
+| Produce the 3 matt brass prototypes | Thomas Petit | In 9 days |
+| Tell Sofia when the packaging files are needed and that Helena must approve them before printing | You | Today |
+| Update the AUBE packaging with Bazar Betelgeuse's new logo (new brand guidelines) and send it to Helena for approval | Sofia Reyes | Before the new logo goes live, in 10 days |
+| Deliver the 1,500 glass globes to the Light City site | Kofi Mensah (Santraginus Glass) | In 3 weeks |
+| Call Helena: reassure her and give a firm answer on quantities (1,500 for the launch + 300 delivered one week after the launch) | You | In the next few days (before the globe confirmation) |
+| Confirm the exact number of globes to Aiko (1,500 + 300 one week later?) | You | Within 4 days |
+| Book the carrier for the globe delivery | Aiko Nguyen | Within 4 days (otherwise the slot is lost) |
+| Assemble the lamps (2 weeks after the globes arrive) | Thomas Petit | From week 3 to week 5 |
+| Transport the lamps to the Bazar Betelgeuse warehouses (3 days) | Aiko Nguyen | Before the launch, in 42 days |
+| Send Marek a short AUBE status update (status, risks, proposal) | You | Before the management committee, in 2 days at 9:00 |

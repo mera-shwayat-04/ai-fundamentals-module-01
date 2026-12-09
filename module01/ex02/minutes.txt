@@ -1,33 +1,24 @@
+MINUTES — Marketing launch of the AUBE range
 
-MINUTES — Marketing Launch of the AUBE Range
-
-- Date: Today (Galactic year 7419; exact date not specified)
-- Participants: Alex Mercer (Meeting Lead), Marek, Léo, Sofia
+- Date: 9 December 7419, 14:02
+- Participants: Alex Mercer (project manager, meeting lead), Marek Nowak (sales director), Léo (marketing), Sofia Reyes (designer)
 
 DECISIONS
-
-- Retail price: Set the retail price for the bedside lamp at €79, replacing the initial €89 proposal following Bazar Betelgeuse's feedback about positioning AUBE as an entry-level range. Marek confirmed that the €79 price remains profitable.
-
-- Photo shoot: Schedule the photo shoot in 14 days instead of 11 days, as the photographer is unavailable on the original date. This still meets the three-week deadline for the launch visuals.
-
-- Advertising budget: Revise the proposed advertising budget from €15,000 to €12,000, covering ads on the Sub-Etha network and inserts in The Hitchhiker's Guide to the Galaxy. The revised budget must be submitted to the finance department for approval.
+- Retail price of the bedside lamp: €79 (not €89), to position AUBE as an entry-level range, as Bazar Betelgeuse asked. Marek checked the margins with Thomas: still profitable.
+- Photo shoot: in 14 days (not 11), because the photographer is not available earlier. This still meets Léo's deadline for the launch visuals (photos within 3 weeks).
+- Advertising budget: €12,000 (not €15,000), for ads on the Sub-Etha network and inserts in The Hitchhiker's Guide to the Galaxy, subject to approval by the finance department.
 
 ACTIONS
-
 | What | Who | By when |
-|---|---|---|
-| Produce the matt brass prototypes | Thomas | In 9 days |
-| Confirm the revised photo shoot arrangements with the photographer | Alex Mercer (Meeting Lead) | Not specified |
-| Write and send the photo shoot brief | Sofia | Within one week |
-| Redo and send the €12,000 advertising budget breakdown | Léo | In 4 days |
-| Meet with the finance department to seek approval for the €12,000 budget | Marek | In 8 days |
-| Send the interior design influencer profiles with a cost estimate | Léo | In 8 days |
-| Write and distribute the meeting minutes | Alex Mercer (Meeting Lead) | Tonight |
+|------|-----|---------|
+| Confirm the photo shoot date (in 14 days) with the photographer | Alex Mercer | Within 2 days |
+| Write and send the photo shoot brief | Sofia Reyes | Within 1 week |
+| Redo the advertising budget breakdown for €12,000 and send it to Marek | Léo | In 4 days |
+| Get the €12,000 budget approved by the finance department | Marek Nowak | In 8 days |
+| Send the list of interior design influencers with a cost estimate | Léo | In 8 days |
+| Write and send the meeting minutes | Alex Mercer | Tonight |
 
 OPEN ISSUES
-
-- Final finance department approval of the €12,000 advertising budget.
-
-- Whether influencers will receive paid partnerships or gifted lamps. This decision will be made after reviewing Léo's list and cost estimate and obtaining budget approval.
-
-- Confirmation and adjustment of the studio booking from day 11 to day 14.
+- Influencers: paid partnership or lamps sent as gifts? To be decided once Léo's list and cost estimate are in and the budget is approved.
+- Final approval of the €12,000 budget by the finance department (meeting in 8 days).
+- Studio booking: the studio was booked for day 11; it must be moved to day 14 to match the photographer.
