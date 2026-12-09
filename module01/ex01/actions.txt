@@ -1,14 +1,14 @@
-| Action                                                                                                                            | Owner                              | Deadline                                                      |
-| --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | ------------------------------------------------------------- |
-| Send matt brass 3D renders of the 3 lamps to Helena Brandt                                                                        | Sofia Reyes                        | Within 5 days (from 2 days ago -> ~3 days left)               |
-| Produce and deliver 3 prototypes in a matt brass finish                                                                           | Thomas Petit                       | In 10 days (from yesterday -> ~9 days left)                   |
-| Clarify when packaging files are needed and whether Helena Brandt must approve them before printing                               | You (Project Manager)              | Before Sofia Reyes completes packaging / as soon as back      |
-| Update AUBE packaging with Bazar Betelgeuse's new logo per BazarBetelgeuse_Guidelines_new.pdf                                       | Sofia Reyes                        | Before printing / new logo rollout in 12 days (~10 days left) |
-| Deliver 1,500 glass globes to the Light City site                                                                                 | Kofi Mensah (Santraginus Glass)    | In 23 days (from 2 days ago -> ~21 days left)                 |
-| Confirm exact number of glass globes (1,500 or more) for transport booking so the carrier slot isn't lost                         | Aiko Nguyen / Thomas Petit / You   | Within 6 days (from 2 days ago -> ~4 days left)               |
-| Book transport for the glass globe delivery                                                                                       | Aiko Nguyen                        | Within 6 days (from 2 days ago -> ~4 days left)               |
-| Complete 2 weeks of assembly and 3 days of transport to Bazar Betelgeuse warehouses for launch                                    | Thomas Petit / Aiko Nguyen         | In time for the launch in 45 days (~42 days left)             |
-| Prepare and deliver a short, clear AUBE status update (current status, risks, suggestions) for the management committee           | You (Project Manager)              | Before management committee in 3 days at 9:00 AM (~2 days)    |
-| Hold a call with Helena Brandt to provide reassurance and give a firm answer on order quantities (1,500 at launch vs +300 later)    | You (Project Manager)              | In the next few days / before the launch                      |
-```[cite: 1]
+
+| Action | Owner | Deadline |
+|---|---|---|
+| Send matt brass 3D renders of the 3 lamps to Helena Brandt | Sofia Reyes | Within 5 days (approximately 3 days remaining) |
+| Produce and deliver 3 prototypes in a matt brass finish | Thomas Petit | In 9 days |
+| Clarify when the packaging files are needed and whether Helena Brandt must approve them before printing | You (Project Manager) | As soon as possible |
+| Update AUBE packaging with Bazar Betelgeuse's new logo according to the new brand guidelines | Sofia Reyes | Before printing; new logo rollout in 12 days |
+| Deliver 1,500 glass globes to the Light City site | Kofi Mensah (Santraginus Glass) | In 3 weeks |
+| Confirm the exact number of glass globes (1,500 or more) for transport booking so the carrier slot isn't lost | You (Project Manager), Thomas Petit and Aiko Nguyen | Within 6 days |
+| Book transport for the glass globe delivery | Aiko Nguyen | Within 6 days |
+| Complete 2 weeks of assembly and 3 days of transport to Bazar Betelgeuse warehouses for launch | Thomas Petit and Aiko Nguyen | Before the launch in 45 days |
+| Prepare and deliver a short, clear AUBE status update covering the current status, risks and suggestions for the management committee | You (Project Manager) | Before the management committee in 3 days at 9:00 AM |
+| Hold a call with Helena Brandt to reassure her and give a firm answer on order quantities (1,500 units for launch, with the possibility of 300 additional units delivered one week later) | You (Project Manager) | In the next few days / before the launch |
 
